@@ -6,13 +6,17 @@
 
 [安装与联动](docs/INSTALL.md) · [星空首窗与恢复](docs/STARTUP.md) · [玩家入门](docs/PLAY.md) · [源码构建](docs/BUILD.md) · [上传报告](docs/UPLOAD.md) · [机器可读清单](mods.json)
 
+## 维度超越之地
+
+新建世界默认进入[维度超越之地](docs/TRANSCENDENCE.md)。从重生之地启程，北探冰相、南赴火相、东入主相、西抵异相。两套安装组合都包含四相生态和像素碎屏入场。老存档保留已有区块，更新前请备份。
+
 ## 项目导航
 
 | 仓库 | 当前版本 | 在这里找到 | 配套提交 |
 | --- | --- | --- | --- |
 | [Core · 核心库](https://github.com/XxttCrystal/CubeTale-Core) | 0.1.10 | 施法管线、属性与伤害 API、通用界面 | [`568afa0`](https://github.com/XxttCrystal/CubeTale-Core/tree/568afa0009c3a60d028756ece3e0be9f8ee6aadb) |
 | [Magic · 方块传说魔法](https://github.com/XxttCrystal/CubeTale-Magic) | 0.1.1 | 正式法术、领域、射弹、训练假人 | [`a5a8140`](https://github.com/XxttCrystal/CubeTale-Magic/tree/a5a81406f686f75d69820ef4dbd4fcd8a57f4da2) |
-| [Dimensional Rescue · 超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | 职业、行迹、武器、翻滚与救援 | [`f255132`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/f255132107a6db5638095a1266587759f84ddca1) |
+| [Dimensional Rescue · 超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | 四相空岛、职业、行迹、武器与救援 | [`760496b`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/760496b0013ee7231eaac767437fdfc9216ee6b1) |
 
 ## 选择安装组合
 

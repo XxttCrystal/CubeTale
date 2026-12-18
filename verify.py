@@ -48,6 +48,19 @@ def verify(folder, minimal):
             check(meta["license"] == "MIT" and mod["modId"] == item["id"]
                   and mod["version"] == item["version"], f"Metadata mismatch: {name}")
             check(not any("_smoke/" in key or "_debug/" in key for key in jar.namelist()), name)
+            if item["id"] == "cube_tale_dimensional_rescue":
+                namespace = item["id"]
+                root = f"com/xxttcrystal/{namespace}/"
+                for part in ("worldgen/SkyGenerator", "worldgen/PhaseBlocks", "client/PhaseSky",
+                             "client/menu/PixelFracture", "client/menu/WorldFracture"):
+                    check(root + part + ".class" in jar.namelist(), f"Missing world component: {part}")
+                preset = json.loads(jar.read(f"data/{namespace}/worldgen/world_preset/transcendence.json"))
+                check(set(preset["dimensions"]) == {"minecraft:overworld", "minecraft:the_end"}, "Unexpected dimensions")
+                for phase in ("ice", "fire"):
+                    for block in ("sand", "sandstone", "grass", "dirt", "pine_log", "pine_leaves"):
+                        state = f"{phase}_{block}"
+                        check(f"assets/{namespace}/blockstates/{state}.json" in jar.namelist(), state)
+                        check(f"data/{namespace}/loot_table/blocks/{state}.json" in jar.namelist(), state)
             if item["id"] == "cube_magic_content":
                 credits = jar.read("assets/cube_magic_content/sounds/spell/credits.txt")
                 check(b"Frank Wen" in credits and b"CC BY 3.0" in credits, "Missing sample attribution")
