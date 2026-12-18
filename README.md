@@ -4,15 +4,15 @@
 
 从魔镜装入第一道法术，到切换武器、点亮行迹、救起倒地的队友。CubeTale 把底层能力、通用魔法和角色玩法分在三个项目中。本仓库固定一组可以一起构建的源码，提供安装清单和玩家指南。
 
-[安装与联动](docs/INSTALL.md) · [玩家入门](docs/PLAY.md) · [源码构建](docs/BUILD.md) · [上传报告](docs/UPLOAD.md) · [机器可读清单](mods.json)
+[安装与联动](docs/INSTALL.md) · [星空首窗与恢复](docs/STARTUP.md) · [玩家入门](docs/PLAY.md) · [源码构建](docs/BUILD.md) · [上传报告](docs/UPLOAD.md) · [机器可读清单](mods.json)
 
 ## 项目导航
 
 | 仓库 | 当前版本 | 在这里找到 | 配套提交 |
 | --- | --- | --- | --- |
-| [Core · 核心库](https://github.com/XxttCrystal/CubeTale-Core) | 0.1.10 | 施法管线、属性与伤害 API、通用界面 | [`14c6d6d`](https://github.com/XxttCrystal/CubeTale-Core/tree/14c6d6d62f152bf0e2571821cb92caab2775987d) |
-| [Magic · 方块传说魔法](https://github.com/XxttCrystal/CubeTale-Magic) | 0.1.1 | 正式法术、领域、射弹、训练假人 | [`eeb2beb`](https://github.com/XxttCrystal/CubeTale-Magic/tree/eeb2beb829947b2cac50dd7637d099abddf981af) |
-| [Dimensional Rescue · 超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | 职业、行迹、武器、翻滚与救援 | [`30df8dc`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/30df8dc2ecfd4a9846be447a9bc3c2767aeed6d1) |
+| [Core · 核心库](https://github.com/XxttCrystal/CubeTale-Core) | 0.1.10 | 施法管线、属性与伤害 API、通用界面 | [`568afa0`](https://github.com/XxttCrystal/CubeTale-Core/tree/568afa0009c3a60d028756ece3e0be9f8ee6aadb) |
+| [Magic · 方块传说魔法](https://github.com/XxttCrystal/CubeTale-Magic) | 0.1.1 | 正式法术、领域、射弹、训练假人 | [`a5a8140`](https://github.com/XxttCrystal/CubeTale-Magic/tree/a5a81406f686f75d69820ef4dbd4fcd8a57f4da2) |
+| [Dimensional Rescue · 超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | 职业、行迹、武器、翻滚与救援 | [`f255132`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/f255132107a6db5638095a1266587759f84ddca1) |
 
 ## 选择安装组合
 
@@ -36,6 +36,8 @@ cd CubeTale/Core
 Linux 和 macOS 使用 `./gradlew`。GitHub 的源码 ZIP 不含子模块内容。仓库只保存项目源码和构建所需文件，第三方 Mod 由 Gradle 从各自的发布源取得。
 
 ## 参与开发
+
+开工前按[仓库守则](AGENTS.md)同步远端并解决冲突。将[协作接入文件](docs/CubeTale-Codex.md)交给 Codex 并指定一个本地目录，即可同步总仓及三个子项目，构建并校验两套组合。
 
 机制和 API 问题请提交到 Core，法术问题提交到 Magic，职业和选角问题提交到超维救援。跨项目问题可在[总仓库](https://github.com/XxttCrystal/CubeTale/issues)反馈，请附版本、安装组合、复现步骤和去除个人信息后的日志片段。
 

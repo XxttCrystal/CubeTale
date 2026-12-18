@@ -29,13 +29,7 @@ JEI 自带 MezzConfig，无需另装。PlayerRevive 依赖 CreativeCore，联机
 
 1. 在独立游戏实例中安装上述 NeoForge，确认启动器使用 Java 21。更新前备份已有存档。
 2. 按[构建指南](BUILD.md)导出，关闭游戏，移出同 ID 的旧版 JAR，然后将所选目录里的 JAR 复制到实例的 `mods/`。不要复制 `-sources.jar`。
-3. 全联动模式需要末境首窗时，编辑实例的 `config/fml.toml`，修改现有键并重启客户端。切回最低组合前先把提供者恢复为 `fmlearlywindow`。
-
-```toml
-earlyWindowControl = true
-earlyWindowProvider = "cubetale_end_margin"
-```
-
+3. 全联动组合随附星空首窗。保持默认设置即可在第一次启动看到。已关闭首窗或使用其他提供器时会保留原选择。切回最低组合或卸载前，请按[备份和恢复指南](STARTUP.md)恢复默认窗口。
 4. 主菜单打开后，在模组列表核对三项 CubeTale 版本。遇到缺少依赖时，先确认加载器、项目版本和上表四个必需前置。
 
 ## 服务端和排错

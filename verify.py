@@ -36,7 +36,12 @@ def verify(folder, minimal):
             check(license_text == (ROOT / "LICENSE").read_text(encoding="utf-8").splitlines(), f"License mismatch: {name}")
             if item["id"] == "early-window":
                 check(b"FMLModType: LIBRARY" in jar.read("META-INF/MANIFEST.MF"), name)
-                check("META-INF/services/net.neoforged.neoforgespi.earlywindow.ImmediateWindowProvider" in jar.namelist(), name)
+                for service, impl in [("ImmediateWindowProvider", "RescueEarlyWindow"),
+                                      ("GraphicsBootstrapper", "StartupBootstrapper")]:
+                    path = "META-INF/services/net.neoforged.neoforgespi.earlywindow." + service
+                    cls = "com.xxttcrystal.rescue.boot." + impl
+                    check(jar.read(path).decode().strip() == cls and cls.replace(".", "/") + ".class" in jar.namelist(),
+                          f"Missing startup service: {service}")
                 continue
             meta = tomllib.loads(jar.read("META-INF/neoforge.mods.toml").decode())
             mod = meta["mods"][0]
