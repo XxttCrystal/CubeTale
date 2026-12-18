@@ -1,0 +1,39 @@
+# 方块传说公开上传报告
+
+**2026-12-18** · [CubeTale](https://github.com/XxttCrystal/CubeTale) · 公开仓库 · 默认分支 `main` · [MIT](../LICENSE)
+
+## 上传内容
+
+[总仓库](../README.md)用 Git 子模块锁定下表的三个提交，并提供[安装与联动](INSTALL.md)、[玩家入门](PLAY.md)、[构建指南](BUILD.md)、[版本数据](../mods.json)和[校验工具](../verify.py)。
+
+| 子仓库 | 版本 | 首次公开提交 | 文件数 |
+| --- | --- | --- | ---: |
+| [CubeTale-Core](https://github.com/XxttCrystal/CubeTale-Core) | 0.1.10 | [`14c6d6d`](https://github.com/XxttCrystal/CubeTale-Core/commit/14c6d6d62f152bf0e2571821cb92caab2775987d) | 675 |
+| [CubeTale-Magic](https://github.com/XxttCrystal/CubeTale-Magic) | 0.1.1 | [`eeb2beb`](https://github.com/XxttCrystal/CubeTale-Magic/commit/eeb2beb829947b2cac50dd7637d099abddf981af) | 276 |
+| [CubeTale-DimensionalRescue](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | [`30df8dc`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/commit/30df8dc2ecfd4a9846be447a9bc3c2767aeed6d1) | 538 |
+
+三个独立源码快照包含正式源码、资源、各自的开发与测试源集。Core 提供 Wrapper 和共享构建逻辑。三个项目的 `src` Git 树均与导出基线一致。首次公开版本包含白魔的牙刻、冥灯以及对应选角初始配置。超维救援保留原构建版本号，复现本批次请使用上表提交。
+
+本次没有推送原工作区的 Git 历史、内部设计档、存档、构建缓存、运行日志和本地配置。提交使用 GitHub noreply 地址。第三方 Mod 由构建任务下载，未将依赖 JAR 收录到源码仓库。未创建二进制 Release。
+
+## 许可与校验
+
+- 原创项目采用 MIT，三个 Mod 的 NeoForge 元数据均为 MIT。主包和首窗包内含 `META-INF/LICENSE`。
+- Magic 的生命绽放乐句保留 Frank Wen 的 FluidR3 GM 采样署名和 CC BY 3.0 说明。Gradle Wrapper 沿用其许可。
+- 检查了本次上传的路径与常见凭据格式。八个第三方 JAR 的 SHA-256 与对应下载源一致，摘要保存在清单中。
+- 原工程导出与公开源码重建的主包在空目录项及部分 JSON 换行上有差异，排除这些差异后文件内容一致。校验工具对项目包检查元数据与内容，对第三方包核对完整文件摘要。
+
+## 验证记录
+
+| 检查 | 结果 |
+| --- | --- |
+| Java 21、Minecraft 1.21.1、NeoForge 21.1.264 | 使用本地依赖缓存完成拆分后的 Gradle 构建及两套导出 |
+| 完整性与版本 | 12 个 JAR 的 ZIP CRC、项目版本、许可、启动服务及必需前置完成核对。最低目录 7 个 JAR 与全联动对应文件逐一一致 |
+| 全联动客户端 | 开发环境首窗、加载过渡和菜单检查通过。另以 12 个正式 JAR 启动，日志确认 `cubetale_end_margin`，主菜单连续渲染 60 帧 |
+| 最低配置客户端 | 独立实例加载 7 个正式 JAR，确认未加载 Jade、JEI、PlayerRevive、CreativeCore，主菜单连续渲染 60 帧 |
+
+两个正式包启动检查都使用独立开发启动器与临时检查器，检查器不在游玩清单内。未测试进入世界后的战斗、联机救援、专用服务器或第三方光影。离线构建没有覆盖全新机器首次下载全部开发依赖的过程。
+
+## 日志中的已知问题
+
+两套客户端均有 Combat Roll 三项属性翻译缺失，以及翻滚动作和动画格式解析错误。最低组合缺少可选 PlayerRevive 时还会出现 `GiveUpPacket` 类加载警告。启动检查通过，实际翻滚表现仍需在世界内验证。

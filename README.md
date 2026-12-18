@@ -1,0 +1,42 @@
+# 方块传说 · CubeTale
+
+**Minecraft 1.21.1**　/　**NeoForge 21.1.264**　/　**Java 21**　/　[MIT](LICENSE)
+
+从魔镜装入第一道法术，到切换武器、点亮行迹、救起倒地的队友。CubeTale 把底层能力、通用魔法和角色玩法分在三个项目中。本仓库固定一组可以一起构建的源码，提供安装清单和玩家指南。
+
+[安装与联动](docs/INSTALL.md) · [玩家入门](docs/PLAY.md) · [源码构建](docs/BUILD.md) · [上传报告](docs/UPLOAD.md) · [机器可读清单](mods.json)
+
+## 项目导航
+
+| 仓库 | 当前版本 | 在这里找到 | 配套提交 |
+| --- | --- | --- | --- |
+| [Core · 核心库](https://github.com/XxttCrystal/CubeTale-Core) | 0.1.10 | 施法管线、属性与伤害 API、通用界面 | [`14c6d6d`](https://github.com/XxttCrystal/CubeTale-Core/tree/14c6d6d62f152bf0e2571821cb92caab2775987d) |
+| [Magic · 方块传说魔法](https://github.com/XxttCrystal/CubeTale-Magic) | 0.1.1 | 正式法术、领域、射弹、训练假人 | [`eeb2beb`](https://github.com/XxttCrystal/CubeTale-Magic/tree/eeb2beb829947b2cac50dd7637d099abddf981af) |
+| [Dimensional Rescue · 超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | 职业、行迹、武器、翻滚与救援 | [`30df8dc`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/30df8dc2ecfd4a9846be447a9bc3c2767aeed6d1) |
+
+## 选择安装组合
+
+| 客户端组合 | 包含内容 | 构建后的目录 |
+| --- | --- | --- |
+| **全联动 · 12 个 JAR** | 最低组合 + PlayerRevive、CreativeCore、Jade、JEI、末境启动窗口 | `Core/build/mods_all_needed/` |
+| **最低 · 7 个 JAR** | 三个 CubeTale Mod + Curios、Combat Roll、Cloth Config、Player Animator | `Core/build/mods_minimum/` |
+
+想体验倒地救援或用 JEI 查法术学习条件，请选择全联动。末境窗口是独立的客户端组件。两个目录选一个，详情见[逐项版本表](docs/INSTALL.md)。
+
+## 获取配套源码与游玩包
+
+安装 Git 和 JDK 21 后，在 PowerShell 中执行以下命令。首次构建需要联网获取依赖。
+
+```powershell
+git clone --recurse-submodules https://github.com/XxttCrystal/CubeTale.git
+cd CubeTale/Core
+.\gradlew.bat -PcubeTaleSuite exportPlayableMods exportMinimumMods
+```
+
+Linux 和 macOS 使用 `./gradlew`。GitHub 的源码 ZIP 不含子模块内容。仓库只保存项目源码和构建所需文件，第三方 Mod 由 Gradle 从各自的发布源取得。
+
+## 参与开发
+
+机制和 API 问题请提交到 Core，法术问题提交到 Magic，职业和选角问题提交到超维救援。跨项目问题可在[总仓库](https://github.com/XxttCrystal/CubeTale/issues)反馈，请附版本、安装组合、复现步骤和去除个人信息后的日志片段。
+
+项目原创内容采用 [MIT](LICENSE)。第三方依赖保留原许可，另见 [Gradle 声明](https://github.com/XxttCrystal/CubeTale-Core/blob/main/THIRD_PARTY.md)和[生命绽放采样署名](https://github.com/XxttCrystal/CubeTale-Magic/blob/main/src/main/resources/assets/cube_magic_content/sounds/spell/credits.txt)。

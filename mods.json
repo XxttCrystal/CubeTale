@@ -1,0 +1,124 @@
+{
+  "snapshot": "2026-12-18",
+  "minecraft": "1.21.1",
+  "neoforge": "21.1.264",
+  "java": 21,
+  "artifacts": [
+    {
+      "id": "cube_tale_magic_lib",
+      "name": "Core",
+      "version": "0.1.10",
+      "filename": "cube_tale_magic_lib-0.1.10.jar",
+      "minimum": true,
+      "purpose": "法术、伤害、属性、形态与通用界面",
+      "source": "https://github.com/XxttCrystal/CubeTale-Core"
+    },
+    {
+      "id": "cube_magic_content",
+      "name": "Magic",
+      "version": "0.1.1",
+      "filename": "cube_magic_content-0.1.1.jar",
+      "minimum": true,
+      "purpose": "法术、装备与训练假人",
+      "source": "https://github.com/XxttCrystal/CubeTale-Magic"
+    },
+    {
+      "id": "cube_tale_dimensional_rescue",
+      "name": "超维救援",
+      "version": "0.1.0",
+      "filename": "cube_tale_dimensional_rescue-0.1.0.jar",
+      "minimum": true,
+      "purpose": "选角、职业技能、行迹与怪物变体",
+      "source": "https://github.com/XxttCrystal/CubeTale-DimensionalRescue"
+    },
+    {
+      "id": "curios",
+      "name": "Curios",
+      "version": "9.5.1+1.21.1",
+      "filename": "curios-9.5.1+1.21.1.jar",
+      "minimum": true,
+      "purpose": "核心库的饰品栏前置",
+      "source": "https://maven.theillusivec4.top/top/theillusivec4/curios/curios-neoforge/9.5.1+1.21.1/curios-neoforge-9.5.1+1.21.1.jar",
+      "sha256": "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
+    },
+    {
+      "id": "combat_roll",
+      "name": "Combat Roll",
+      "version": "2.0.6+1.21.1",
+      "filename": "combat_roll-2.0.6+1.21.1.jar",
+      "minimum": true,
+      "purpose": "翻滚与闪避，超维救援锁定此版本",
+      "source": "https://modrinth.com/mod/wGKYL7st/version/FT7t1n1a",
+      "sha256": "4904ae4c392d51c431c915822d817de608fd524632021ce417a17ce1a0185f17"
+    },
+    {
+      "id": "cloth_config",
+      "name": "Cloth Config",
+      "version": "15.0.140",
+      "filename": "cloth_config-15.0.140.jar",
+      "minimum": true,
+      "purpose": "超维救援要求的配置前置",
+      "source": "https://modrinth.com/mod/9s6osm5g/version/izKINKFg",
+      "sha256": "65e722e0d98431a07c45f8bdd8d529a217cc8c175fde1740248bd5c1b4f3c0d4"
+    },
+    {
+      "id": "playeranimator",
+      "name": "Player Animator",
+      "version": "2.0.4+1.21.1",
+      "filename": "playeranimator-2.0.4+1.21.1.jar",
+      "minimum": true,
+      "purpose": "Combat Roll 的动画前置",
+      "source": "https://modrinth.com/mod/gedNE4y2/version/HJZB6bmA",
+      "sha256": "dbe5de45f5cd60c0e5e47af14e6d564534a98456e973cf670cb881f6938eee92"
+    },
+    {
+      "id": "playerrevive",
+      "name": "PlayerRevive",
+      "version": "2.1.3",
+      "filename": "playerrevive-2.1.3.jar",
+      "minimum": false,
+      "purpose": "倒地、放弃与队友救援",
+      "source": "https://modrinth.com/mod/playerrevive/version/WkALsK2l",
+      "sha256": "1699b7e1767b6b41a1e7a40241c67de0d82432d3052a70e8d8f3ee3d3f9568fa"
+    },
+    {
+      "id": "creativecore",
+      "name": "CreativeCore",
+      "version": "2.13.58",
+      "filename": "creativecore-2.13.58.jar",
+      "minimum": false,
+      "purpose": "PlayerRevive 的必需前置",
+      "source": "https://modrinth.com/mod/creativecore/version/7vkRUaIC",
+      "sha256": "86735c7895658d6cdfb39495551fcea2255e620618af4a1fe04d8f2383d55d2e"
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "version": "15.10.6+neoforge",
+      "filename": "jade-15.10.6+neoforge.jar",
+      "minimum": false,
+      "purpose": "准星指向的实体生命信息",
+      "source": "https://modrinth.com/mod/jade",
+      "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
+    },
+    {
+      "id": "jei",
+      "name": "JEI",
+      "version": "19.64.0.455",
+      "filename": "jei-19.64.0.455.jar",
+      "minimum": false,
+      "purpose": "法术书、晶核与学习条件查询",
+      "source": "https://maven.blamejared.com/mezz/jei/jei-1.21.1-neoforge/19.64.0.455/jei-1.21.1-neoforge-19.64.0.455.jar",
+      "sha256": "f7a9de3d7ee07eed8d293a1a1a0f6afaac556eb43c103523457bd07ebb551e7b"
+    },
+    {
+      "id": "early-window",
+      "name": "末境启动窗口",
+      "version": "0.1.0",
+      "filename": "cube_tale_dimensional_rescue-0.1.0-early-window.jar",
+      "minimum": false,
+      "purpose": "客户端冷启动画面，随超维救援构建",
+      "source": "https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/main/src/earlyWindow"
+    }
+  ]
+}
