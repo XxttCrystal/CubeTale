@@ -2,6 +2,13 @@
 
 **2026-12-18** · [CubeTale](https://github.com/XxttCrystal/CubeTale) · 公开仓库 · 默认分支 `main` · [MIT](../LICENSE)
 
+## 2026-12-18 · 白魔技能与全局射弹倍率
+
+- 本次配套提交为 [Core 88d349a](https://github.com/XxttCrystal/CubeTale-Core/commit/88d349af466e4cc3d8c79ce57ee8e2a01cea4eda)、[Magic d34edc9](https://github.com/XxttCrystal/CubeTale-Magic/commit/d34edc9f8f8ef31fbd7473bd37ec683a7df7e191)、[DimensionalRescue b08b744](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/commit/b08b74420cdc804ba3952d7ffcf1942788b0420b)。总仓已同步版本表、安装清单和子模块指针。
+- Core 0.1.11 调整射弹伤害与暴伤默认值，兼容旧存档。Magic 0.1.2 更新专项测试的预期与属性还原值。超维救援 0.1.0 调整白魔技能和中英文说明，详见[白魔伤害与行迹](WHITE_MAGE.md)。
+- 开发仓可见客户端验证白魔主流程 211 项、飞刀专项 131 项。满行迹满蓄灭龙矢连续穿过三个目标，每次命中伤害均为 126。旧档兼容使用模拟旧实体和射弹快照测试。
+- 分仓后核对源码与测试文件一致，使用 JDK 21 和本地依赖缓存构建三个模块并编译专项测试。全联动 12 个 JAR、最低 7 个 JAR 均通过 verify.py。本次同步未重复运行客户端，未验证独立服务器。
+
 ## 2026-12-18 · 维度超越之地
 
 - 总仓锁定[超维救援 760496b](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/commit/760496b0013ee7231eaac767437fdfc9216ee6b1)，Core 和 Magic 的提交保持原值。超维救援继续使用 0.1.0，依赖清单无变化。

@@ -6,6 +6,10 @@
 
 [安装与联动](docs/INSTALL.md) · [星空首窗与恢复](docs/STARTUP.md) · [玩家入门](docs/PLAY.md) · [源码构建](docs/BUILD.md) · [上传报告](docs/UPLOAD.md) · [机器可读清单](mods.json)
 
+## 白魔与射弹伤害更新
+
+普通射弹按发射时的倍率结算，默认倍率为 1，暴击伤害倍率默认 1.5。白魔的初始常数为 1.10，点满小行迹为 2.10。查看[技能倍率、行迹与旧存档说明](docs/WHITE_MAGE.md)。本次请同步更新三个 Mod，超维救援 0.1.0 沿用原文件名。
+
 ## 维度超越之地
 
 新建世界默认进入[维度超越之地](docs/TRANSCENDENCE.md)。从重生之地启程，北探冰相、南赴火相、东入主相、西抵异相。两套安装组合都包含四相生态和像素碎屏入场。老存档保留已有区块，更新前请备份。
@@ -14,9 +18,9 @@
 
 | 仓库 | 当前版本 | 在这里找到 | 配套提交 |
 | --- | --- | --- | --- |
-| [Core · 核心库](https://github.com/XxttCrystal/CubeTale-Core) | 0.1.10 | 施法管线、属性与伤害 API、通用界面 | [`568afa0`](https://github.com/XxttCrystal/CubeTale-Core/tree/568afa0009c3a60d028756ece3e0be9f8ee6aadb) |
-| [Magic · 方块传说魔法](https://github.com/XxttCrystal/CubeTale-Magic) | 0.1.1 | 正式法术、领域、射弹、训练假人 | [`a5a8140`](https://github.com/XxttCrystal/CubeTale-Magic/tree/a5a81406f686f75d69820ef4dbd4fcd8a57f4da2) |
-| [Dimensional Rescue · 超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | 四相空岛、职业、行迹、武器与救援 | [`760496b`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/760496b0013ee7231eaac767437fdfc9216ee6b1) |
+| [Core · 核心库](https://github.com/XxttCrystal/CubeTale-Core) | 0.1.11 | 施法管线、属性与伤害 API、通用界面 | [`88d349a`](https://github.com/XxttCrystal/CubeTale-Core/tree/88d349af466e4cc3d8c79ce57ee8e2a01cea4eda) |
+| [Magic · 方块传说魔法](https://github.com/XxttCrystal/CubeTale-Magic) | 0.1.2 | 正式法术、领域、射弹、训练假人 | [`d34edc9`](https://github.com/XxttCrystal/CubeTale-Magic/tree/d34edc9f8f8ef31fbd7473bd37ec683a7df7e191) |
+| [Dimensional Rescue · 超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | 0.1.0 | 四相空岛、职业、行迹、武器与救援 | [`b08b744`](https://github.com/XxttCrystal/CubeTale-DimensionalRescue/tree/b08b74420cdc804ba3952d7ffcf1942788b0420b) |
 
 ## 选择安装组合
 

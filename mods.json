@@ -7,8 +7,8 @@
     {
       "id": "cube_tale_magic_lib",
       "name": "Core",
-      "version": "0.1.10",
-      "filename": "cube_tale_magic_lib-0.1.10.jar",
+      "version": "0.1.11",
+      "filename": "cube_tale_magic_lib-0.1.11.jar",
       "minimum": true,
       "purpose": "法术、伤害、属性、形态与通用界面",
       "source": "https://github.com/XxttCrystal/CubeTale-Core"
@@ -16,8 +16,8 @@
     {
       "id": "cube_magic_content",
       "name": "Magic",
-      "version": "0.1.1",
-      "filename": "cube_magic_content-0.1.1.jar",
+      "version": "0.1.2",
+      "filename": "cube_magic_content-0.1.2.jar",
       "minimum": true,
       "purpose": "法术、装备与训练假人",
       "source": "https://github.com/XxttCrystal/CubeTale-Magic"
