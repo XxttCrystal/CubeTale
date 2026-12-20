@@ -25,10 +25,11 @@ Windows PowerShell 使用 `.\gradlew.bat` 替代 `./gradlew`。如果已克隆�
 | `./gradlew -PcubeTaleSuite :content:runClient` | 魔法内容开发客户端 |
 | `./gradlew -PcubeTaleSuite :rescue:checkStartupWindow` | 独立检查首次选择、保留配置和备份冲突 |
 | `./gradlew -PcubeTaleSuite :rescue:runEndMenuSmokeClient -PstartupRestoreOnly=true` | 隔离客户端验证首窗与恢复按钮 |
+| `./gradlew -PcubeTaleSuite :rescue:runWhiteSmokeClient -PdossierReview=true` | 在创建世界前检查选角、滚动、技能顺序、说明与图标，不提交角色选择 |
 | `./gradlew -PcubeTaleSuite :rescue:runSkySmokeClient` | 检查四相地形、结构、入场动画和存档重开 |
 | `./gradlew -PcubeTaleSuite :rescue:runClient` | 三个项目一起运行的开发客户端 |
 
-导出目录由 Gradle 同步，个人附加 Mod 请保存在游戏实例中。使用 Python 3.11 或更高版本可在总仓库根目录执行 `python verify.py` 校验两套包。校验读取 JAR 内部元数据、版权文件和第三方文件 SHA-256。
+导出目录由 Gradle 同步，个人附加 Mod 请保存在游戏实例中。使用 Python 3.11 或更高版本可在总仓库根目录执行 `python verify.py` 校验两套包。校验读取 JAR 内部元数据、版权文件和第三方文件 SHA-256。超维救援沿用相同文件名时，还会核对中英文选角标题和被动说明，帮助识别旧包。
 
 ## 更新与贡献
 

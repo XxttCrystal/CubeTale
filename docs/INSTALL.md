@@ -2,7 +2,11 @@
 
 [项目首页](../README.md) · [构建命令](BUILD.md) · [玩家指南](PLAY.md) · [版本数据](../mods.json)
 
-本表对应 **2026-12-18** 项目快照。运行环境为 Minecraft Java 版 1.21.1、NeoForge 21.1.264、Java 21。本次更新请同时替换 Core 0.1.11、Magic 0.1.2 和超维救援 0.1.0。超维救援沿用原文件名，旧包也需要替换。请先备份世界，参阅[白魔倍率和旧存档说明](WHITE_MAGE.md)。
+本表对应 **2026-12-20** 项目快照。运行环境为 Minecraft Java 版 1.21.1、NeoForge 21.1.264、Java 21。
+
+**从 12 月 18 日白魔版升级**时，保留 Core 0.1.11、Magic 0.1.2 和原有启动窗口组件，重新构建并替换同名的 `cube_tale_dimensional_rescue-0.1.0.jar` 即可。打开选角界面后，冰系角色和无忆战士应各有五张职业技能卡。
+
+从更早版本升级时，按下表配齐三个 Mod。请先备份世界，参阅[白魔倍率和旧存档说明](WHITE_MAGE.md)。
 
 ## 全联动客户端清单
 
@@ -12,7 +16,7 @@
 | --- | --- | --- | :---: |
 | [Core](https://github.com/XxttCrystal/CubeTale-Core) | `cube_tale_magic_lib-0.1.11.jar` | 法术、伤害、属性、形态与通用界面 | ✓ |
 | [Magic](https://github.com/XxttCrystal/CubeTale-Magic) | `cube_magic_content-0.1.2.jar` | 法术、装备与训练假人 | ✓ |
-| [超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | `cube_tale_dimensional_rescue-0.1.0.jar` | 选角、职业技能、行迹与怪物变体 | ✓ |
+| [超维救援](https://github.com/XxttCrystal/CubeTale-DimensionalRescue) | `cube_tale_dimensional_rescue-0.1.0.jar` | 选角档案、职业技能、行迹与怪物变体 | ✓ |
 | [Curios](https://maven.theillusivec4.top/top/theillusivec4/curios/curios-neoforge/9.5.1+1.21.1/curios-neoforge-9.5.1+1.21.1.jar) | `curios-9.5.1+1.21.1.jar` | 核心库的饰品栏前置 | ✓ |
 | [Combat Roll](https://modrinth.com/mod/wGKYL7st/version/FT7t1n1a) | `combat_roll-2.0.6+1.21.1.jar` | 翻滚与闪避，超维救援锁定此版本 | ✓ |
 | [Cloth Config](https://modrinth.com/mod/9s6osm5g/version/izKINKFg) | `cloth_config-15.0.140.jar` | 超维救援要求的配置前置 | ✓ |

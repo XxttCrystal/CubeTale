@@ -15,6 +15,26 @@ def check(ok, message):
         raise SystemExit(message)
 
 
+def check_dossiers(jar, namespace):
+    # Older Rescue builds use the same version and filename. Check the actual selection text.
+    passives = {
+        "ice_emoji": ("frost_edge", "frost_ward", "ice_immunity"),
+        "stariver": ("rotation", "guard", "stances", "melee"),
+        "white_mage": ("last_stand", "afterimage", "analysis"),
+    }
+    prefix = f"character.{namespace}."
+    for locale in ("zh_cn", "en_us"):
+        texts = json.loads(jar.read(f"assets/{namespace}/lang/{locale}.json"))
+        keys = [prefix + "skills"]
+        for role, entries in passives.items():
+            keys.append(f"{prefix}{role}.description")
+            for entry in entries:
+                key = f"{prefix}{role}.{entry}"
+                keys.extend((key, key + ".title"))
+        for key in keys:
+            check(texts.get(key, "").strip(), f"Missing character selection text in {locale}: {key}")
+
+
 def verify(folder, minimal):
     expected = {item["filename"]: item for item in MANIFEST["artifacts"]
                 if not minimal or item["minimum"]}
@@ -50,6 +70,7 @@ def verify(folder, minimal):
             check(not any("_smoke/" in key or "_debug/" in key for key in jar.namelist()), name)
             if item["id"] == "cube_tale_dimensional_rescue":
                 namespace = item["id"]
+                check_dossiers(jar, namespace)
                 root = f"com/xxttcrystal/{namespace}/"
                 for part in ("worldgen/SkyGenerator", "worldgen/PhaseBlocks", "client/PhaseSky",
                              "client/menu/PixelFracture", "client/menu/WorldFracture"):

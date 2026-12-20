@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-18",
+  "snapshot": "2026-12-20",
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
   "java": 21,
@@ -28,7 +28,7 @@
       "version": "0.1.0",
       "filename": "cube_tale_dimensional_rescue-0.1.0.jar",
       "minimum": true,
-      "purpose": "选角、职业技能、行迹与怪物变体",
+      "purpose": "选角档案、职业技能、行迹与怪物变体",
       "source": "https://github.com/XxttCrystal/CubeTale-DimensionalRescue"
     },
     {
